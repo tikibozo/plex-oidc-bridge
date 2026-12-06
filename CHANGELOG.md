@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.23](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.22...v0.6.23) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update alpine docker tag to v3.25 ([#70](https://github.com/tikibozo/plex-oidc-bridge/issues/70)) ([ab08690](https://github.com/tikibozo/plex-oidc-bridge/commit/ab08690f7b837c34358c444c49fa141b04718b21))
+* **deps:** update module github.com/golang-jwt/jwt/v5 to v5.4.0 ([#71](https://github.com/tikibozo/plex-oidc-bridge/issues/71)) ([a9fd923](https://github.com/tikibozo/plex-oidc-bridge/commit/a9fd9233acb4898e05bfb9ad31597cbd925e1f59))
+
 ## [0.6.22](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.21...v0.6.22) (2026-11-22)
 
 
