@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.24](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.23...v0.6.24) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update golang docker tag to v1.27.5 ([#73](https://github.com/tikibozo/plex-oidc-bridge/issues/73)) ([aee7a6b](https://github.com/tikibozo/plex-oidc-bridge/commit/aee7a6b92d6b7b70dd789ebf7318e834303de479))
+
 ## [0.6.23](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.22...v0.6.23) (2026-12-06)
 
 
