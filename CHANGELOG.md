@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.25](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.24...v0.6.25) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update alpine:3.25 docker digest to deacde4 ([#76](https://github.com/tikibozo/plex-oidc-bridge/issues/76)) ([59c27ce](https://github.com/tikibozo/plex-oidc-bridge/commit/59c27ce8a153f8d4ed85575fdc9b7e4ef7c036a8))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#77](https://github.com/tikibozo/plex-oidc-bridge/issues/77)) ([76a125b](https://github.com/tikibozo/plex-oidc-bridge/commit/76a125b5f050c501a5ad5d431b2126f1c00a340c))
+
 ## [0.6.24](https://github.com/tikibozo/plex-oidc-bridge/compare/v0.6.23...v0.6.24) (2026-12-13)
 
 
